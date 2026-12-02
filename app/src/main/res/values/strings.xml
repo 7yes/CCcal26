@@ -1,0 +1,220 @@
+<resources>
+    <string name="app_name">mCal3</string>
+
+    <!-- Selector & header -->
+    <string name="calc_tab">Calc %1$d</string>
+    <string name="calc_title">Calculator %1$d</string>
+    <string name="calc_selector">Choose calculator</string>
+    <string name="action_rename">Rename</string>
+    <string name="rename_title">Rename calculator</string>
+    <string name="rename_counter">%1$d / %2$d</string>
+    <string name="rename_hint">Leave empty to use the default name.</string>
+    <string name="sent_to">Sent to %1$s</string>
+
+    <!-- Common actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_more">More options</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+
+    <!-- Memory & scientific -->
+    <string name="memory_clear">Memory clear</string>
+    <string name="memory_recall">Memory recall</string>
+    <string name="memory_add">Memory add</string>
+    <string name="memory_subtract">Memory subtract</string>
+    <string name="memory_cd">Memory: %1$s</string>
+    <string name="scientific_mode">Scientific functions</string>
+
+    <!-- History -->
+    <plurals name="history_button">
+        <item quantity="one">History, %1$d calculation</item>
+        <item quantity="other">History, %1$d calculations</item>
+    </plurals>
+    <plurals name="history_subtitle">
+        <item quantity="one">%1$s · %2$d calculation</item>
+        <item quantity="other">%1$s · %2$d calculations</item>
+    </plurals>
+    <string name="history_title">History</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_clear_title">Clear history?</string>
+    <string name="history_clear_body">All calculations of this calculator will be removed. Pinned ones are kept.</string>
+    <string name="history_just_now">Just now</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_body">Press = and your results will appear here.</string>
+    <string name="history_no_matches_title">No matches</string>
+    <string name="history_no_matches_body">Nothing found for \"%1$s\".</string>
+    <string name="history_search">Search numbers or notes</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="history_pinned">Pinned</string>
+    <string name="history_recent">Recent</string>
+    <string name="history_pin">Pin</string>
+    <string name="history_unpin">Unpin</string>
+    <string name="history_add_note">Add note</string>
+    <string name="history_edit_note">Edit note</string>
+    <string name="history_note_placeholder">e.g. Rent split, March</string>
+    <string name="history_deleted">Calculation deleted</string>
+    <string name="history_share">Share history</string>
+    <string name="history_share_text">Share as text</string>
+    <string name="history_share_csv">Export as CSV</string>
+    <string name="history_share_title">Share history</string>
+    <string name="history_restore">Restore and edit</string>
+    <string name="history_insert">Insert</string>
+    <string name="history_insert_cd">Insert %1$s at cursor</string>
+    <string name="history_entry_cd">%1$s equals %2$s, %3$s</string>
+
+    <!-- Keys -->
+    <string name="key_clear">All clear</string>
+    <string name="key_parens">Parentheses</string>
+    <string name="key_percent">Percent</string>
+    <string name="key_divide">Divide</string>
+    <string name="key_multiply">Multiply</string>
+    <string name="key_minus">Minus</string>
+    <string name="key_plus">Plus</string>
+    <string name="key_decimal">Decimal point</string>
+    <string name="key_backspace">Backspace</string>
+    <string name="key_backspace_long">Clear expression</string>
+    <string name="key_equals">Equals</string>
+    <string name="key_sin">Sine</string>
+    <string name="key_cos">Cosine</string>
+    <string name="key_tan">Tangent</string>
+    <string name="key_ln">Natural logarithm</string>
+    <string name="key_log">Logarithm base 10</string>
+    <string name="key_angle_deg">Degrees. Switch to radians</string>
+    <string name="key_angle_rad">Radians. Switch to degrees</string>
+    <string name="key_sqrt">Square root</string>
+    <string name="key_square">Square</string>
+    <string name="key_power">Power</string>
+    <string name="key_factorial">Factorial</string>
+    <string name="key_pi">Pi</string>
+    <string name="key_e">Euler\'s number</string>
+
+    <!-- Spoken expression -->
+    <string name="speak_plus">plus</string>
+    <string name="speak_minus">minus</string>
+    <string name="speak_times">times</string>
+    <string name="speak_divide">divided by</string>
+    <string name="speak_percent">percent</string>
+    <string name="speak_open">open parenthesis</string>
+    <string name="speak_close">close parenthesis</string>
+    <string name="speak_point">point</string>
+    <string name="speak_power">to the power of</string>
+    <string name="speak_squared">squared</string>
+    <string name="speak_factorial">factorial</string>
+    <string name="speak_pi">pi</string>
+    <string name="speak_sqrt">square root of</string>
+
+    <!-- Display -->
+    <string name="expression_empty">Empty</string>
+    <string name="expression_cd">Expression: %1$s</string>
+    <string name="cursor_state">Cursor at position %1$d of %2$d</string>
+    <string name="action_edit">Edit expression</string>
+    <string name="action_cursor_left">Move cursor left</string>
+    <string name="action_cursor_right">Move cursor right</string>
+    <string name="action_cursor_start">Move cursor to start</string>
+    <string name="action_cursor_end">Move cursor to end</string>
+    <string name="result_cd">Result: %1$s</string>
+    <string name="preview_cd">Preview: %1$s</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_send_to">Send to %1$s</string>
+
+    <!-- Errors -->
+    <string name="error_div_zero">Can\'t divide by zero</string>
+    <string name="error_invalid">Incomplete expression</string>
+    <string name="error_too_large">Number too large</string>
+    <string name="error_undefined">Undefined</string>
+
+    <!-- Tools -->
+    <string name="tools_title">Tools</string>
+    <string name="tools_tip">Tip &amp; split</string>
+    <string name="tools_percent">Percent</string>
+    <string name="tools_converter">Units</string>
+    <string name="tools_use">Use in calculator</string>
+    <string name="tip_bill">Bill amount</string>
+    <string name="tip_percent">Tip</string>
+    <string name="tip_people">People</string>
+    <string name="tip_people_fewer">Fewer people</string>
+    <string name="tip_people_more">More people</string>
+    <string name="tip_round_up">Round up</string>
+    <string name="tip_round_up_body">Each share rounded up to a whole amount; the extra goes to the tip.</string>
+    <string name="tip_enter_bill">Enter the bill amount to see the split.</string>
+    <string name="tip_total_due">Total to pay</string>
+    <string name="tip_each_pays">Each person pays</string>
+    <string name="tip_tip">Tip</string>
+    <string name="tip_total">Total</string>
+    <string name="tip_tip_each">Tip per person</string>
+    <string name="tip_use_each">Use share</string>
+    <string name="tip_use_total">Use total</string>
+    <string name="percent_mode_of">X% of Y</string>
+    <string name="percent_mode_discount">Discount</string>
+    <string name="percent_mode_increase">Increase</string>
+    <string name="percent_mode_change">% change</string>
+    <string name="percent_mode_what">What %</string>
+    <string name="percent_label_percent">Percent (%)</string>
+    <string name="percent_label_of">Of value</string>
+    <string name="percent_label_discount">Discount (%)</string>
+    <string name="percent_label_price">Original price</string>
+    <string name="percent_label_increase">Increase (%)</string>
+    <string name="percent_label_value">Value</string>
+    <string name="percent_label_from">From</string>
+    <string name="percent_label_to">To</string>
+    <string name="percent_label_part">Part</string>
+    <string name="percent_label_whole">Whole</string>
+    <string name="percent_answer_of">Result</string>
+    <string name="percent_answer_discount">Price after discount</string>
+    <string name="percent_answer_increase">Value after increase</string>
+    <string name="percent_answer_change">Change</string>
+    <string name="percent_answer_what">Part is this much of the whole</string>
+    <string name="percent_enter_values">Enter both values to see the answer.</string>
+    <string name="percent_undefined">Undefined: the starting value can\'t be zero.</string>
+    <string name="convert_value">Value</string>
+    <string name="convert_swap">Swap units</string>
+    <string name="convert_enter_value">Enter a value to convert.</string>
+    <string name="convert_all_units">All units</string>
+    <string name="unit_length">Length</string>
+    <string name="unit_mass">Weight</string>
+    <string name="unit_temperature">Temperature</string>
+    <string name="unit_volume">Volume</string>
+    <string name="unit_area">Area</string>
+    <string name="unit_speed">Speed</string>
+    <string name="unit_time">Time</string>
+    <string name="unit_data">Data</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic">Material You colors</string>
+    <string name="settings_dynamic_body">Use colors from your wallpaper instead of blue, mint and coral.</string>
+    <string name="settings_numbers">Numbers</string>
+    <string name="settings_number_format">Number format</string>
+    <string name="format_auto">Automatic (%1$s)</string>
+    <string name="settings_grouping">Thousands separators</string>
+    <string name="settings_grouping_body">Group digits in results, like 1,234,567.</string>
+    <string name="settings_angle">Angles for sin, cos, tan</string>
+    <string name="angle_degrees">Degrees</string>
+    <string name="angle_radians">Radians</string>
+    <string name="settings_feedback">Sound &amp; vibration</string>
+    <string name="settings_vibration">Vibration on key press</string>
+    <string name="haptics_off">Off</string>
+    <string name="haptics_light">Light</string>
+    <string name="haptics_medium">Medium</string>
+    <string name="haptics_strong">Strong</string>
+    <string name="settings_sounds">Key sounds</string>
+    <string name="settings_sounds_body">Play a click when pressing keys.</string>
+    <string name="settings_calculators">Calculators</string>
+    <string name="settings_rename_tip">Long-press a calculator tab, or tap its title, to rename it.</string>
+    <string name="settings_reset_names">Reset names</string>
+    <string name="settings_version">mCal3 %1$s</string>
+
+    <!-- Widget & tile -->
+    <string name="widget_label">mCal3 calculator</string>
+    <string name="widget_description">A mini calculator right on your home screen.</string>
+    <string name="tile_label">Calculator</string>
+</resources>
