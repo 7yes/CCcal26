@@ -206,7 +206,7 @@ fun CalculatorScreen(
                     spacing = if (state.settings.scientific) 8.dp else 12.dp,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .aspectRatio(if (state.settings.scientific) 1.12f else 0.92f, matchHeightConstraintsFirst = false),
+                        .aspectRatio(if (state.settings.scientific) 1.48f else 1.22f, matchHeightConstraintsFirst = false),
                 )
             }
         }
